@@ -1,0 +1,4 @@
+Forsatak (فرصتك)
+App code, design and icon: created for the owner with AI assistance.
+Font: Tajawal by Boutros Fonts / Mohamed Gaber, SIL Open Font License 1.1 (https://openfontlicense.org). Bundled as woff2 files.
+No third-party runtime dependencies. Runs on Node.js (built-in node:sqlite).
