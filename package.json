@@ -1,0 +1,16 @@
+{
+  "name": "forsatak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "فرصتك | Forsatak — منصة عربية مجانية بالكامل لفرص العمل والعمل الحر والتدريب",
+  "type": "commonjs",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "UNLICENSED"
+}
